@@ -283,7 +283,7 @@ footer{padding:clamp(50px,8vw,90px) clamp(5%,8vw,10%);border-top:1px solid var(-
   <span class="htag rv">A NEW BIRTH</span>
   <span class="hsub rv">Experience the future of Computer Science Engineering through a harmonious blend of logic and creativity.</span>
   <div class="ticker-box rv">
-    <div class="ti on"><span class="tl">Event Date</span><span class="tv">April 17, 2026</span></div>
+    <div class="ti on"><span class="tl">Event Date</span><span class="tv">April 16, 2026</span></div>
     <div class="ti"><span class="tl">Online Register</span><span class="tv">Rs. 150 / Head</span></div>
     <div class="ti"><span class="tl">On-Spot Register</span><span class="tv">Rs. 200 / Head</span></div>
     <div class="ti"><span class="tl">Rewards</span><span class="tv">Exciting Prizes</span></div>
@@ -404,10 +404,10 @@ footer{padding:clamp(50px,8vw,90px) clamp(5%,8vw,10%);border-top:1px solid var(-
       <span class="ev-tag">Game hard. Dominate the battleground.</span>
       <p>Compete in high-intensity multiplayer gaming matches where strategy, reflex, and teamwork decide the winner.</p>
       <ul class="ev-rules">
-        <li>Team (2–4 members)</li>
+
         <li>Custom lobby match</li>
         <li>Fair play rules strictly followed</li>
-        <li>Top 3 teams win</li>
+        <li>Top 2 teams win</li>
       </ul>
       <a href="#register" class="ev-link">Register →</a>
     </div>
@@ -459,7 +459,7 @@ footer{padding:clamp(50px,8vw,90px) clamp(5%,8vw,10%);border-top:1px solid var(-
 <!-- SCHEDULE -->
 <section id="schedule">
   <h2 class="stitle rv">Event Schedule</h2>
-  <p class="ssub rv">17 April 2026</p>
+  <p class="ssub rv">16 April 2026</p>
   <div class="tl2">
     <div class="tl2-row"><div class="tl2-card"><div class="tl2-time">09:00 – 10:45</div><h3><i class="ph ph-microphone-stage" style="color:var(--g1);margin-right:8px"></i>Inauguration</h3><p>Opening ceremony and keynote</p></div></div>
     <div class="tl2-row"><div class="tl2-card"><div class="tl2-time">10:45 – 11:00</div><h3><i class="ph ph-coffee" style="color:var(--g1);margin-right:8px"></i>Break</h3><p>Network and refresh</p></div></div>
@@ -578,7 +578,7 @@ addEventListener('scroll', chk, {passive:true});
 chk(); /* run on load for above-fold items */
 const ti=document.querySelectorAll('.ti');let ix=0;
 setInterval(()=>{ti[ix].classList.remove('on');ix=(ix+1)%ti.length;ti[ix].classList.add('on')},3500);
-const end=new Date('2026-04-15T18:00:00').getTime();
+const end=new Date('2026-04-16T18:00:00').getTime();
 function upd(){const g=end-Date.now();if(g<=0)return;const d=Math.floor(g/864e5),h=Math.floor(g%864e5/36e5),m=Math.floor(g%36e5/6e4),s=Math.floor(g%6e4/1e3);['d','h','m','s'].forEach((k,i)=>document.getElementById('cd-'+k).textContent=String([d,h,m,s][i]).padStart(2,'0'))}
 upd();setInterval(upd,1000);
 </script>
